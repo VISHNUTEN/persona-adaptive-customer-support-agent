@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/faiss_index/*
+!data/faiss_index/.gitkeep
+.streamlit/
+*.egg-info/
+dist/
+build/
